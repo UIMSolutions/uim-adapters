@@ -1,0 +1,27 @@
+{
+  "http": {
+    "bindAddresses": ["127.0.0.1", "::1"],
+    "port": 8080,
+    "tlsCertificate": "",
+    "tlsKey": ""
+  },
+  "database": {
+    "driver": "HDBODBC",
+    "odbcLibrary": "libodbc.so.2",
+    "host": "localhost",
+    "port": 30015,
+    "databaseName": "",
+    "schema": "",
+    "encrypt": true,
+    "validateCertificate": true,
+    "poolSize": 8,
+    "connectTimeoutSeconds": 10,
+    "queryTimeoutSeconds": 60
+  },
+  "api": {
+    "readOnly": false,
+    "rawSql": true,
+    "defaultRows": 1000,
+    "maxRows": 10000
+  }
+}

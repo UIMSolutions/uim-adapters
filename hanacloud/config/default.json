@@ -1,0 +1,18 @@
+{
+  "http": {
+    "bindAddresses": ["127.0.0.1", "::1"],
+    "port": 8081,
+    "tlsCertificate": "",
+    "tlsKey": ""
+  },
+  "cloud": {
+    "adminKeyFile": "",
+    "serviceManagerKeyFile": "",
+    "caFile": "",
+    "connectTimeoutSeconds": 10,
+    "readTimeoutSeconds": 60
+  },
+  "api": {
+    "readOnly": false
+  }
+}

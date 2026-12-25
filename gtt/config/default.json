@@ -1,0 +1,30 @@
+{
+  "http": {
+    "bindAddresses": ["127.0.0.1", "::1"],
+    "port": 8082,
+    "tlsCertificate": "",
+    "tlsKey": ""
+  },
+  "tenant": {
+    "url": "",
+    "name": "",
+    "user": "",
+    "passwordFile": "",
+    "tokenUrl": ""
+  },
+  "orderEvents": {
+    "url": "",
+    "user": "",
+    "passwordFile": "",
+    "tokenUrl": ""
+  },
+  "client": {
+    "caFile": "",
+    "connectTimeoutSeconds": 10,
+    "readTimeoutSeconds": 120,
+    "maxResponseMegabytes": 64
+  },
+  "api": {
+    "readOnly": false
+  }
+}

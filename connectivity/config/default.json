@@ -1,0 +1,18 @@
+{
+  "http": {
+    "bindAddresses": ["127.0.0.1", "::1"],
+    "port": 8083,
+    "tlsCertificate": "",
+    "tlsKey": ""
+  },
+  "sap": {
+    "keyFile": "",
+    "instance": "",
+    "caFile": "",
+    "connectTimeoutSeconds": 10,
+    "readTimeoutSeconds": 60
+  },
+  "api": {
+    "readOnly": false
+  }
+}

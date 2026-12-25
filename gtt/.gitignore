@@ -1,0 +1,5 @@
+/uim-gtt-rest
+/uim-gtt-test
+/config/local.json
+/config/*secret*
+/config/*password*
